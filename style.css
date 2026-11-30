@@ -1,0 +1,113 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f2f4f8;
+  margin: 0;
+  padding: 16px;
+  color: #222;
+}
+
+.container {
+  max-width: 900px;
+  margin: auto;
+}
+
+.box {
+  background: white;
+  border-radius: 8px;
+  padding: 16px;
+  margin-bottom: 16px;
+  box-shadow: 0 1px 4px #0002;
+}
+
+.venues,
+.slots {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+button {
+  padding: 10px 14px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  background: white;
+  color: #222;
+  cursor: pointer;
+}
+
+button.active,
+button.selected {
+  background: #1e3a8a;
+  color: white;
+}
+
+.available { background: #c8f2d8; }
+.pending { background: #fff0b3; }
+.reserved { background: #f7c6cc; }
+
+button:disabled {
+  cursor: not-allowed;
+}
+
+span.available,
+span.pending,
+span.reserved {
+  padding: 2px 6px;
+  border-radius: 4px;
+}
+
+input[type="text"],
+input[type="number"],
+input[type="email"],
+input[type="tel"],
+input[type="date"] {
+  padding: 8px;
+  margin: 4px 0 12px;
+  box-sizing: border-box;
+}
+
+form input:not([type="checkbox"]) {
+  width: 100%;
+}
+
+label {
+  display: block;
+  margin-top: 8px;
+  font-weight: bold;
+}
+
+.equipment {
+  border: 0;
+  padding: 0;
+  margin: 0 0 16px;
+}
+
+.equipment legend {
+  font-weight: bold;
+}
+
+.equipment label {
+  display: inline-block;
+  margin-right: 12px;
+  font-weight: normal;
+}
+
+hr {
+  border: 0;
+  border-top: 1px solid #ddd;
+  margin: 18px 0;
+}
+
+h3 {
+  margin: 10px 0;
+  color: #1e3a8a;
+}
+
+.msg {
+  color: #176534;
+  font-weight: bold;
+}
+
+.msg.error {
+  color: #a12323;
+}
